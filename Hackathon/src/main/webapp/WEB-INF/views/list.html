@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>TITLE</th>
+            <th>GENGE</th>
+            <th>Quantity</th>
+        </tr>
+        <tr th:each="g:${games}">
+            <th th:text="${g.id}" ></th>
+            <th th:text="${g.title}" ></th>
+            <th th:text="${g.genge}" ></th>
+            <th th:text="${g.quantity}" ></th>
+        </tr>
+
+    </table>
+</body>
+</html>
